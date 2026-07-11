@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Arteri — .Feast</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,500;0,9..144,600;1,9..144,400&family=Literata:ital,wght@0,300;0,400;1,400&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="scroller" id="scroller">
+
+  <section class="hero">
+    <div class="page-num">01 / 07</div>
+    <div class="eyebrow">Sun Eater · 2024</div>
+    <h1>Arteri</h1>
+    <div class="artist"><strong>.Feast</strong> — dari album <em>Membangun &amp; Menghancurkan</em></div>
+    <div class="tagline">sebuah ruang untuk merenung, tempat kata-kata menemukan maknanya pada setiap pendengar</div>
+    <div class="scroll-cue">gulir ke bawah <span>&#8595;</span></div>
+  </section>
+
+  <section>
+    <div class="page-num">02 / 07</div>
+    <div class="eyebrow">Renungan</div>
+    <div class="verse">
+      <p><strong>Arteri</strong> bukanlah sekadar lagu. Ia adalah ruang untuk merenung, tempat kata-kata menemukan maknanya pada setiap pendengar. Ketika lirik <em>"aku pura-pura tak tahu, aku pura-pura tak sadar"</em> mengalun, rasanya ia sedang berbicara tentang sesuatu yang lebih dekat daripada sekadar kisah seseorang. Namun, tentang kebiasaan manusia memilih diam, seolah ketidaktahuan lebih menenangkan daripada menerima kenyataan.</p>
+    </div>
+  </section>
+
+  <section>
+    <div class="page-num">03 / 07</div>
+    <div class="eyebrow">Renungan</div>
+    <div class="verse">
+      <p>Ironisnya, begitu banyak orang berjalan dengan keyakinan bahwa hanya merekalah yang memahami segala sesuatu. Padahal, pernahkah mereka berkaca? Sebab sering kali yang paling jauh dari kebenaran bukanlah mereka yang tidak tahu, melainkan mereka yang merasa paling tahu.</p>
+    </div>
+  </section>
+
+  <section>
+    <div class="page-num">04 / 07</div>
+    <div class="eyebrow">Renungan</div>
+    <div class="verse">
+      <p>Layaknya medusa yang menyembunyikan racunnya di balik keelokan, tidak semua yang tampak manis hadir untuk menyelamatkan. Ada manis yang hanya menjadi selimut bagi racun, membuat seseorang terlena hingga lupa bahwa dirinya sedang tenggelam. Semakin nikmat rasanya, semakin sunyi dasar tempat ia berakhir.</p>
+    </div>
+  </section>
+
+  <section>
+    <div class="page-num">05 / 07</div>
+    <div class="eyebrow">Renungan</div>
+    <div class="verse">
+      <p>Namun, luka yang paling dalam bukan berasal dari racun itu sendiri. Ia lahir dari tangan yang tak pernah kita curigai. Dari mereka yang diberi tempat, dipercaya tanpa syarat, lalu perlahan mengubah kepercayaan menjadi kekecewaan. Bukan karena kita gagal membaca watak mereka, melainkan karena ketulusan sering kali tidak mengenal prasangka.</p>
+    </div>
+  </section>
+
+  <section>
+    <div class="page-num">06 / 07</div>
+    <div class="eyebrow">Renungan</div>
+    <div class="verse">
+      <p>Barangkali itulah mengapa kekecewaan selalu terasa begitu berat. Sebab ia tidak pernah datang dari orang yang jauh, melainkan dari mereka yang pernah kita anggap bagian dari rasa percaya itu sendiri.</p>
+    </div>
+  </section>
+
+  <section class="closing">
+    <div class="page-num">07 / 07</div>
+    <div class="eyebrow">Akhir Peradaban Manusia</div>
+
+    <blockquote>
+      "Mengalir berkelana, meluncur di arteri."
+      <cite>Arteri — .Feast</cite>
+    </blockquote>
+
+    <div class="spotify-card">
+      <iframe
+        src="https://open.spotify.com/embed/track/1LDYaddflYM0ht2DnSLS4s?utm_source=generator&theme=0"
+        width="100%"
+        height="152"
+        frameborder="0"
+        allow="encrypted-media; picture-in-picture"
+        loading="lazy">
+      </iframe>
+    </div>
+
+    <div class="listen-link">
+      <a href="https://open.spotify.com/track/1LDYaddflYM0ht2DnSLS4s?si=e7af436504574d41" target="_blank" rel="noopener">
+        Buka di Spotify
+      </a>
+    </div>
+  </section>
+
+</div>
+
+<script>
+const verses = document.querySelectorAll('.verse');
+
+const io = new IntersectionObserver((entries)=>{
+    entries.forEach(e=>{
+        if(e.isIntersecting){
+            e.target.classList.add('visible');
+        }
+    });
+},{
+    threshold:0.4
+});
+
+verses.forEach(v=>io.observe(v));
+</script>
+
+</body>
+</html>
